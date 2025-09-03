@@ -69,7 +69,7 @@ a {
 
 .btn-primary {
     background: linear-gradient(135deg, #2E7D32, #4CAF50);
-    color: white;
+    
     box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
 }
 
@@ -86,7 +86,7 @@ a {
 
 .btn-secondary:hover {
     background: #2E7D32;
-    color: white;
+    
 }
 
 .btn-outline {
@@ -97,7 +97,7 @@ a {
 
 .btn-outline:hover {
     background: #2E7D32;
-    color: white;
+    
     border-color: #2E7D32;
 }
 
@@ -156,7 +156,7 @@ a {
 
 .whatsapp-btn {
     background: #25D366;
-    color: white;
+    
     padding: 8px;
     border-radius: 50%;
     display: flex;
@@ -226,17 +226,16 @@ a {
 }
 
 .highlight {
-    background: linear-gradient(135deg, #2E7D32, #4CAF50);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: #2E7D32;
+    font-weight: 700;
 }
 
 .hero-subtitle {
     font-size: 1.25rem;
-    color: #666;
+    color: #333;
     margin-bottom: 2rem;
     line-height: 1.6;
+    font-weight: 500;
 }
 
 .hero-buttons {
@@ -466,7 +465,7 @@ a {
 .filter-btn.active,
 .filter-btn:hover {
     background: #2E7D32;
-    color: white;
+    
     border-color: #2E7D32;
 }
 
@@ -598,7 +597,7 @@ a {
 .contact-form {
     padding: 6rem 0;
     background: linear-gradient(135deg, #2E7D32, #4CAF50);
-    color: white;
+    
 }
 
 .contact-content {
@@ -611,13 +610,13 @@ a {
 .contact-info h2 {
     font-size: 2.5rem;
     margin-bottom: 1rem;
-    color: white;
+    
 }
 
 .contact-info p {
     font-size: 1.1rem;
     margin-bottom: 2rem;
-    color: rgba(255, 255, 255, 0.9);
+    
 }
 
 .contact-features {
@@ -638,7 +637,7 @@ a {
 }
 
 .contact-feature span {
-    color: rgba(255, 255, 255, 0.9);
+    
 }
 
 .form {
@@ -748,7 +747,7 @@ a {
 /* Footer */
 .footer {
     background: #1a1a1a;
-    color: white;
+    
     padding: 3rem 0 1rem;
 }
 
@@ -761,7 +760,7 @@ a {
 
 .footer-section h4 {
     margin-bottom: 1rem;
-    color: white;
+    
 }
 
 .footer-section ul {
@@ -831,7 +830,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: white;
+    
     font-size: 1.5rem;
     box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
     z-index: 1000;
@@ -1295,7 +1294,7 @@ textarea:focus {
     width: 60px;
     height: 60px;
     background: linear-gradient(135deg, #2E7D32, #4CAF50);
-    color: white;
+    
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -1730,7 +1729,7 @@ textarea:focus {
 .search-form button {
     padding: 12px 20px;
     background: #2E7D32;
-    color: white;
+    
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -1769,13 +1768,13 @@ textarea:focus {
 
 .tag:hover {
     background: #2E7D32;
-    color: white;
+    
 }
 
 /* Site Statistics */
 .site-stats {
     background: linear-gradient(135deg, #2E7D32, #4CAF50);
-    color: white;
+    
     padding: 2rem;
     border-radius: 12px;
     margin-bottom: 2rem;
@@ -1784,7 +1783,7 @@ textarea:focus {
 .site-stats h2 {
     text-align: center;
     margin-bottom: 2rem;
-    color: white;
+    
 }
 
 .stats-grid {
@@ -1805,14 +1804,14 @@ textarea:focus {
     display: block;
     font-size: 2.5rem;
     font-weight: 700;
-    color: white;
+    
     line-height: 1;
     margin-bottom: 0.5rem;
 }
 
 .stat-label {
     font-size: 0.9rem;
-    color: rgba(255, 255, 255, 0.9);
+    
     text-transform: uppercase;
     letter-spacing: 0.5px;
 }
@@ -1856,7 +1855,7 @@ textarea:focus {
 .hero-section {
     padding: 120px 0 80px;
     text-align: center;
-    color: white;
+    
 }
 
 .hero-content {
@@ -1867,13 +1866,13 @@ textarea:focus {
 .hero-title {
     font-size: 3rem;
     margin-bottom: 1rem;
-    color: white;
+    /*  */
 }
 
 .hero-subtitle {
     font-size: 1.2rem;
     margin-bottom: 2rem;
-    color: rgba(255, 255, 255, 0.9);
+    /*  */
 }
 
 .cta-button {
@@ -1972,7 +1971,7 @@ textarea:focus {
     width: 50px;
     height: 50px;
     background: linear-gradient(135deg, #2E7D32, #4CAF50);
-    color: white;
+    
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -2023,7 +2022,7 @@ textarea:focus {
     left: 0;
     right: 0;
     background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
-    color: white;
+    
     padding: 2rem;
     transform: translateY(100%);
     transition: transform 0.3s ease;
@@ -2035,12 +2034,12 @@ textarea:focus {
 
 .portfolio-overlay h3 {
     margin-bottom: 0.5rem;
-    color: white;
+    
 }
 
 .portfolio-overlay p {
     margin: 0;
-    color: rgba(255, 255, 255, 0.9);
+    
 }
 
 /* Pricing Grid */
@@ -2078,7 +2077,7 @@ textarea:focus {
     left: 50%;
     transform: translateX(-50%);
     background: #2E7D32;
-    color: white;
+    
     padding: 0.5rem 1rem;
     border-radius: 20px;
     font-size: 0.9rem;
@@ -2116,7 +2115,7 @@ textarea:focus {
 .pricing-button {
     display: inline-block;
     background: #2E7D32;
-    color: white;
+    
     padding: 12px 24px;
     border-radius: 8px;
     text-decoration: none;
@@ -2274,7 +2273,7 @@ textarea:focus {
 .calculate-button {
     width: 100%;
     background: #2E7D32;
-    color: white;
+    
     padding: 14px;
     border: none;
     border-radius: 8px;
@@ -2316,7 +2315,7 @@ textarea:focus {
 
 .order-button {
     background: #2E7D32;
-    color: white;
+    
 }
 
 .order-button:hover {
@@ -2331,7 +2330,7 @@ textarea:focus {
 
 .consultation-button:hover {
     background: #2E7D32;
-    color: white;
+    
 }
 
 /* Requirements Grid */
@@ -2416,7 +2415,7 @@ textarea:focus {
     border-radius: 20px;
     font-size: 0.8rem;
     font-weight: 600;
-    color: white;
+    
 }
 
 .urgent-card.express .urgent-badge {
@@ -2689,7 +2688,7 @@ textarea:focus {
 
 .zone {
     background: rgba(46, 125, 50, 0.9);
-    color: white;
+    
     padding: 1rem;
     border-radius: 8px;
     text-align: center;
@@ -2944,7 +2943,7 @@ textarea:focus {
 .submit-button {
     width: 100%;
     background: #2E7D32;
-    color: white;
+    
     padding: 14px;
     border: none;
     border-radius: 8px;
@@ -3066,7 +3065,7 @@ textarea:focus {
     gap: 0.5rem;
     font-size: 1.5rem;
     font-weight: 700;
-    color: white;
+    
     margin-bottom: 1rem;
 }
 
@@ -3077,7 +3076,7 @@ textarea:focus {
 /* Footer Section Headers */
 .footer-section h3 {
     margin-bottom: 1rem;
-    color: white;
+    
     font-size: 1.1rem;
 }
 
