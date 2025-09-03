@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Доставка - EcoBoxMaster</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-leaf"></i>
+                    <span>EcoBoxMaster</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="index.html#catalog">Каталог</a></li>
+                    <li><a href="index.html#services">Услуги</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" style="background: linear-gradient(135deg, #2d5a27 0%, #4a7c59 100%); padding: 120px 0 80px;">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Доставка упаковки</h1>
+                    <p class="hero-subtitle">Быстрая и надежная доставка по Москве, области и всей России</p>
+                    <a href="#calculator" class="cta-button">Рассчитать доставку</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Delivery Options -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Способы доставки</h2>
+                <div class="delivery-options">
+                    <div class="delivery-card">
+                        <div class="delivery-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>Курьерская доставка</h3>
+                        <p>Доставка до двери по Москве и области</p>
+                        <ul class="delivery-features">
+                            <li>По Москве: от 500 ₽</li>
+                            <li>По области: от 800 ₽</li>
+                            <li>Время: 1-2 дня</li>
+                            <li>Бесплатно от 50 000 ₽</li>
+                        </ul>
+                    </div>
+                    <div class="delivery-card">
+                        <div class="delivery-icon">
+                            <i class="fas fa-warehouse"></i>
+                        </div>
+                        <h3>Самовывоз</h3>
+                        <p>Забрать заказ с нашего склада</p>
+                        <ul class="delivery-features">
+                            <li>Бесплатно</li>
+                            <li>Пн-Пт: 9:00-18:00</li>
+                            <li>Сб: 10:00-16:00</li>
+                            <li>Готовность: в день заказа</li>
+                        </ul>
+                    </div>
+                    <div class="delivery-card">
+                        <div class="delivery-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3>Транспортные компании</h3>
+                        <p>Доставка в регионы России</p>
+                        <ul class="delivery-features">
+                            <li>ПЭК, Деловые Линии, КИТ</li>
+                            <li>Расчет по тарифам ТК</li>
+                            <li>Время: 2-7 дней</li>
+                            <li>До терминала или двери</li>
+                        </ul>
+                    </div>
+                    <div class="delivery-card">
+                        <div class="delivery-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Экспресс-доставка</h3>
+                        <p>Срочная доставка в день заказа</p>
+                        <ul class="delivery-features">
+                            <li>По Москве: от 1500 ₽</li>
+                            <li>Время: 2-4 часа</li>
+                            <li>Только рабочие дни</li>
+                            <li>До 17:00</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Delivery Zones -->
+        <section class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Зоны доставки</h2>
+                <div class="zones-content">
+                    <div class="zones-map">
+                        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=600&h=400&fit=crop" alt="Карта доставки">
+                        <div class="map-overlay">
+                            <div class="zone zone-1">
+                                <span>Зона 1</span>
+                                <p>МКАД</p>
+                            </div>
+                            <div class="zone zone-2">
+                                <span>Зона 2</span>
+                                <p>До 30 км</p>
+                            </div>
+                            <div class="zone zone-3">
+                                <span>Зона 3</span>
+                                <p>До 50 км</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="zones-info">
+                        <h3>Тарифы по зонам</h3>
+                        <div class="zone-tariff">
+                            <div class="zone-header">
+                                <span class="zone-name">Зона 1 - Москва в пределах МКАД</span>
+                                <span class="zone-price">от 500 ₽</span>
+                            </div>
+                            <ul>
+                                <li>Стандартная доставка: 1-2 дня</li>
+                                <li>Экспресс-доставка: 2-4 часа</li>
+                                <li>Бесплатно от 50 000 ₽</li>
+                            </ul>
+                        </div>
+                        <div class="zone-tariff">
+                            <div class="zone-header">
+                                <span class="zone-name">Зона 2 - Московская область до 30 км</span>
+                                <span class="zone-price">от 800 ₽</span>
+                            </div>
+                            <ul>
+                                <li>Стандартная доставка: 1-3 дня</li>
+                                <li>Экспресс по согласованию</li>
+                                <li>Бесплатно от 75 000 ₽</li>
+                            </ul>
+                        </div>
+                        <div class="zone-tariff">
+                            <div class="zone-header">
+                                <span class="zone-name">Зона 3 - Московская область до 50 км</span>
+                                <span class="zone-price">от 1200 ₽</span>
+                            </div>
+                            <ul>
+                                <li>Стандартная доставка: 2-4 дня</li>
+                                <li>По согласованию с логистом</li>
+                                <li>Бесплатно от 100 000 ₽</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transport Companies -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Транспортные компании</h2>
+                <div class="transport-companies">
+                    <div class="company-card">
+                        <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=200&h=100&fit=crop" alt="ПЭК">
+                        <h3>ПЭК</h3>
+                        <p>Надежная доставка по всей России</p>
+                        <ul>
+                            <li>До терминала: 2-5 дней</li>
+                            <li>До двери: 3-7 дней</li>
+                            <li>Страхование груза</li>
+                        </ul>
+                    </div>
+                    <div class="company-card">
+                        <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=200&h=100&fit=crop" alt="Деловые Линии">
+                        <h3>Деловые Линии</h3>
+                        <p>Быстрая доставка в крупные города</p>
+                        <ul>
+                            <li>До терминала: 1-4 дня</li>
+                            <li>До двери: 2-6 дней</li>
+                            <li>Отслеживание груза</li>
+                        </ul>
+                    </div>
+                    <div class="company-card">
+                        <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=200&h=100&fit=crop" alt="КИТ">
+                        <h3>КИТ</h3>
+                        <p>Экономичная доставка</p>
+                        <ul>
+                            <li>До терминала: 3-7 дней</li>
+                            <li>Выгодные тарифы</li>
+                            <li>Широкая сеть</li>
+                        </ul>
+                    </div>
+                    <div class="company-card">
+                        <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=200&h=100&fit=crop" alt="СДЭК">
+                        <h3>СДЭК</h3>
+                        <p>Экспресс-доставка</p>
+                        <ul>
+                            <li>До пункта выдачи: 1-3 дня</li>
+                            <li>До двери: 2-5 дней</li>
+                            <li>Быстрое оформление</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Delivery Calculator -->
+        <section id="calculator" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Калькулятор доставки</h2>
+                <div class="calculator-content">
+                    <div class="calculator-form">
+                        <h3>Рассчитать стоимость доставки</h3>
+                        <form class="delivery-calculator">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Откуда</label>
+                                    <input type="text" value="Москва, склад EcoBoxMaster" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label>Куда</label>
+                                    <input type="text" id="destination" placeholder="Введите адрес доставки">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Вес (кг)</label>
+                                    <input type="number" id="weight" placeholder="10" min="1" max="1000">
+                                </div>
+                                <div class="form-group">
+                                    <label>Объем (м³)</label>
+                                    <input type="number" id="volume" placeholder="0.1" min="0.01" max="10" step="0.01">
+                                </div>
+                                <div class="form-group">
+                                    <label>Способ доставки</label>
+                                    <select id="delivery-method">
+                                        <option value="courier">Курьерская доставка</option>
+                                        <option value="pickup">Самовывоз</option>
+                                        <option value="transport">Транспортная компания</option>
+                                        <option value="express">Экспресс-доставка</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="button" onclick="calculateDelivery()" class="calculate-button">Рассчитать</button>
+                        </form>
+                    </div>
+                    <div class="calculator-result">
+                        <h3>Результат расчета</h3>
+                        <div id="delivery-result" class="result-display">
+                            <p>Заполните данные для расчета стоимости доставки</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Delivery Terms -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Условия доставки</h2>
+                <div class="terms-grid">
+                    <div class="term-card">
+                        <div class="term-icon">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <h3>Упаковка</h3>
+                        <ul>
+                            <li>Надежная упаковка в пленку</li>
+                            <li>Защита от влаги и повреждений</li>
+                            <li>Маркировка "Хрупкий груз"</li>
+                            <li>Паллетирование для больших партий</li>
+                        </ul>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Приемка</h3>
+                        <ul>
+                            <li>Проверка количества при получении</li>
+                            <li>Осмотр на предмет повреждений</li>
+                            <li>Подписание документов</li>
+                            <li>Рекламации в течение 24 часов</li>
+                        </ul>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Страхование</h3>
+                        <ul>
+                            <li>Страхование груза до 100 000 ₽</li>
+                            <li>Возмещение при утере или порче</li>
+                            <li>Фотофиксация повреждений</li>
+                            <li>Быстрое урегулирование</li>
+                        </ul>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Сроки</h3>
+                        <ul>
+                            <li>Точное время доставки</li>
+                            <li>SMS-уведомления</li>
+                            <li>Отслеживание груза онлайн</li>
+                            <li>Гарантия соблюдения сроков</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Часто задаваемые вопросы</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Можно ли заказать доставку в выходные?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Курьерская доставка по Москве возможна в субботу до 16:00. Воскресенье - выходной день. Экспресс-доставка только в рабочие дни.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Как отследить мой заказ?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>После отправки вы получите трек-номер для отслеживания. Также наш менеджер будет информировать вас о статусе доставки.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Что делать, если груз пришел поврежденным?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Обязательно зафиксируйте повреждения при получении и сообщите нам в течение 24 часов. Мы заменим поврежденный товар бесплатно.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Есть ли ограничения по весу и размерам?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Курьерская доставка: до 500 кг. Для больших партий используем грузовой транспорт. Габариты согласовываются индивидуально.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Заказать доставку</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Отдел логистики</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+7 (495) 123-45-67 доб. 3</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>delivery@ecoboxmaster.ru</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Пн-Пт: 9:00-18:00, Сб: 10:00-16:00</span>
+                        </div>
+                        <div class="contact-benefits">
+                            <h4>Адрес склада для самовывоза:</h4>
+                            <p>г. Москва, ул. Складская, д. 15, стр. 2<br>
+                            Режим работы: Пн-Пт 9:00-18:00, Сб 10:00-16:00<br>
+                            Парковка для легковых автомобилей</p>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Телефон" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Адрес доставки" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Способ доставки</option>
+                                <option value="courier">Курьерская доставка</option>
+                                <option value="pickup">Самовывоз</option>
+                                <option value="transport">Транспортная компания</option>
+                                <option value="express">Экспресс-доставка</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Описание груза (вес, объем, особенности)" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Заказать доставку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>EcoBoxMaster</span>
+                    </div>
+                    <p>Экологичная упаковка для вашего бизнеса. Качество, надежность, забота о природе.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vkontakte"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Продукция</h3>
+                    <ul>
+                        <li><a href="microcorrugated.html">Микрогофрокартон</a></li>
+                        <li><a href="kraft.html">Крафт-картон</a></li>
+                        <li><a href="confectionery.html">Коробки для конфет</a></li>
+                        <li><a href="gift-boxes.html">Подарочные коробки</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Услуги</h3>
+                    <ul>
+                        <li><a href="branding.html">Брендинг упаковки</a></li>
+                        <li><a href="custom-sizes.html">Нестандартные размеры</a></li>
+                        <li><a href="urgent-production.html">Срочное производство</a></li>
+                        <li><a href="delivery.html">Доставка</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Информация</h3>
+                    <ul>
+                        <li><a href="about.html">О компании</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><a href="privacy.html">Политика конфиденциальности</a></li>
+                        <li><a href="sitemap.html">Карта сайта</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EcoBoxMaster. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function calculateDelivery() {
+            const destination = document.getElementById('destination').value;
+            const weight = document.getElementById('weight').value;
+            const volume = document.getElementById('volume').value;
+            const method = document.getElementById('delivery-method').value;
+            
+            if (!destination || !weight || !volume) {
+                alert('Пожалуйста, заполните все поля');
+                return;
+            }
+            
+            let basePrice = 0;
+            let deliveryTime = '';
+            let methodName = '';
+            
+            switch(method) {
+                case 'courier':
+                    basePrice = 500;
+                    deliveryTime = '1-2 дня';
+                    methodName = 'Курьерская доставка';
+                    break;
+                case 'pickup':
+                    basePrice = 0;
+                    deliveryTime = 'В день готовности';
+                    methodName = 'Самовывоз';
+                    break;
+                case 'transport':
+                    basePrice = 800;
+                    deliveryTime = '2-7 дней';
+                    methodName = 'Транспортная компания';
+                    break;
+                case 'express':
+                    basePrice = 1500;
+                    deliveryTime = '2-4 часа';
+                    methodName = 'Экспресс-доставка';
+                    break;
+            }
+            
+            // Добавляем стоимость за вес и объем
+            const weightCost = Math.max(0, (weight - 10) * 20);
+            const volumeCost = Math.max(0, (volume - 0.1) * 500);
+            
+            const totalPrice = basePrice + weightCost + volumeCost;
+            
+            document.getElementById('delivery-result').innerHTML = `
+                <div class="delivery-result">
+                    <div class="result-item">
+                        <span>Способ доставки:</span>
+                        <strong>${methodName}</strong>
+                    </div>
+                    <div class="result-item">
+                        <span>Стоимость:</span>
+                        <strong>${totalPrice} ₽</strong>
+                    </div>
+                    <div class="result-item">
+                        <span>Срок доставки:</span>
+                        <strong>${deliveryTime}</strong>
+                    </div>
+                    <div class="result-details">
+                        <p>Адрес: ${destination}</p>
+                        <p>Вес: ${weight} кг, Объем: ${volume} м³</p>
+                        ${totalPrice === 0 ? '<p class="free-delivery">Бесплатно!</p>' : ''}
+                    </div>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>
